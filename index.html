@@ -1,6 +1,11 @@
 <body><script>
-  document.body.innerHTML = new URLSearchParams(window.location.search).get(
+  const value = new URLSearchParams(window.location.search).get(
     "html",
   );
+  if (html) {
+
+    document.body.innerHTML = html
+  }
+  
 </script>
 </body>
