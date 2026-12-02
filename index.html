@@ -2,9 +2,9 @@
   const value = new URLSearchParams(window.location.search).get(
     "html",
   );
-  if (html) {
+  if (value) {
 
-    document.body.innerHTML = html
+    document.body.innerHTML = value
   }
   
 </script>
